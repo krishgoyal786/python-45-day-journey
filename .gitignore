@@ -1,0 +1,10 @@
+# Virtual environment (private Python packages for this PC only)
+.venv/
+
+# Python auto-generated cache files
+__pycache__/
+*.pyc
+
+# OS thumbnail/system files
+Thumbs.db
+.DS_Store

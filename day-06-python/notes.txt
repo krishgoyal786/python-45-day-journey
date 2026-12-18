@@ -1,0 +1,12 @@
+ Don't worry—nothing will be lost when you shut down your PC:
+
+  1. All your code & folders are saved permanently on your computer inside ~/OneDrive/Desktop/jan 2027 (roadmap/ plus day-01-python through day-06-
+  python).
+  2. Even if you open a brand-new chat tomorrow, you won't lose your progress. I just added your local Python path and a resume note at the top of
+  roadmap/README.md, where Days 1–6 are already checked [x] as done.
+  3. Tomorrow, just open ~/OneDrive/Desktop/jan 2027 (or resume this conversation) and say:
+  │ "Check roadmap/README.md and start Day 7."
+
+
+  Everything will pick up right where we left off. Good night and see you tomorrow!
+
