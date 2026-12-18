@@ -41,7 +41,7 @@
 - [x] **Day 9 — How the Web Works + HTML5 Basics** *(Done in `day-09-html`)*
   - Learn: Client vs Server, URLs, HTTP (`GET`/`POST`), HTML structure (`head`, `body`, headings, lists, links, images).
   - Build: Your first simple personal profile webpage (`index.html`).
-- [ ] **Day 10 — HTML Forms, Tables & Semantic Tags**
+- [x] **Day 10 — HTML Forms, Tables & Semantic Tags** *(Done in `day-10-html-forms-tables`)*
   - Learn: `<form>`, `<input>`, `<label>`, `<button>`, `<table>`, `<header>`, `<main>`, `<footer>` (Django relies heavily on HTML forms!).
   - Build: A Contact / Registration form page + Class Timetable table.
 - [ ] **Day 11 — CSS3 Basics (Colors, Fonts, Box Model)**
