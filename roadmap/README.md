@@ -29,7 +29,7 @@
 - [x] **Day 7 — Python Mini-Project + OOP Basics (`class`, `object`, `__init__`)** *(Done in `day-07-python`)*
   - Learn: Classes & objects (Django models and views use classes heavily).
   - Build: `Product` warm-up + **Inventory / Mini Shop Cart CLI** (saves receipts to `receipt.txt`).
-- [ ] **Day 8 — Git & GitHub + Virtual Environments (`venv`, `pip`)**
+- [x] **Day 8 — Git & GitHub + Virtual Environments (`venv`, `pip`)** *(Done in `day-08-git-venv`)*
   - Learn: `git init`, `git status`, `git add`, `git commit`, `git push`, `.gitignore`, and `python -m venv .venv`.
   - Output: Push your Days 1–7 work to your first real GitHub repository!
 
