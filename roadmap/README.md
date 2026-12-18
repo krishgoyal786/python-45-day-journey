@@ -44,7 +44,7 @@
 - [x] **Day 10 — HTML Forms, Tables & Semantic Tags** *(Done in `day-10-html-forms-tables`)*
   - Learn: `<form>`, `<input>`, `<label>`, `<button>`, `<table>`, `<header>`, `<main>`, `<footer>` (Django relies heavily on HTML forms!).
   - Build: A Contact / Registration form page + Class Timetable table.
-- [ ] **Day 11 — CSS3 Basics (Colors, Fonts, Box Model)**
+- [x] **Day 11 — CSS3 Basics (Colors, Fonts, Box Model)** *(Done in `day-11-css-basics`)*
   - Learn: Selectors, colors, margins, borders, padding, linking `style.css` to HTML.
   - Build: Style your profile page cleanly.
 - [ ] **Day 12 — CSS Flexbox & Responsive Design**
