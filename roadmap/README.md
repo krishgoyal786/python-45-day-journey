@@ -50,7 +50,7 @@
 - [x] **Day 12 — CSS Flexbox & Responsive Design** *(Done in `day-12-css-flexbox-responsive`)*
   - Learn: `display: flex`, alignment, cards, navbars, media queries for mobile screens.
   - Build: A responsive **Portfolio Landing Page** (navbar + hero + 3 project cards).
-- [ ] **Day 13 — Bootstrap 5 (Fast, Clean UI for Backend Devs)**
+- [x] **Day 13 — Bootstrap 5 (Fast, Clean UI for Backend Devs)** *(Done in `day-13-bootstrap`)*
   - Learn: Grid system, Bootstrap buttons, forms, cards, alerts, navbars.
   - Output: Rebuild a clean dashboard/form UI in half the time.
 - [ ] **Day 14 — JavaScript Basics (Variables, Functions, Arrays, Objects)**
