@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krish Goyal — Portfolio (Day 12)</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar (Flexbox: logo left, links right) -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="#" class="logo">Krish Goyal</a>
+        <nav class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="container">
+          <span class="badge">45-Day Roadmap &bull; Day 12</span>
+          <h1>Building Full-Stack Web Apps from Scratch</h1>
+          <p class="hero-text">
+            Hi, I'm Krish—an aspiring Python &amp; Django developer learning
+            HTML5, CSS3, JavaScript, SQL, and Django step by step.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn">View My Projects</a>
+            <a
+              href="https://github.com/krishgoyal786/python-45-day-journey"
+              target="_blank"
+              class="btn btn-outline"
+            >
+              GitHub Repo
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section (Flexbox: 4 equal cards side by side) -->
+      <section id="projects" class="projects-section">
+        <div class="container">
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <span class="tag">Python &bull; Day 7</span>
+              <h3>Mini Shop Cart CLI</h3>
+              <p>
+                Object-oriented terminal shopping cart using Python classes,
+                inventory checks, and automatic receipt saving to a text file.
+              </p>
+              <a href="../day-07-python/ex2_mini_shop_cart.py" class="card-link">
+                View Script &rarr;
+              </a>
+            </article>
+
+            <article class="project-card">
+              <span class="tag">HTML5 &bull; Day 10</span>
+              <h3>Internship Registration</h3>
+              <p>
+                Multi-page semantic HTML5 registration form and study timetable
+                linked together with accessible labels and inputs.
+              </p>
+              <a
+                href="../day-10-html-forms-tables/registration.html"
+                class="card-link"
+              >
+                Open Page &rarr;
+              </a>
+            </article>
+
+            <article class="project-card">
+              <span class="tag">CSS3 &bull; Day 11</span>
+              <h3>Styled Profile Page</h3>
+              <p>
+                Clean card-based developer profile styled with external CSS3,
+                custom typography, hover buttons, and Box Model spacing.
+              </p>
+              <a href="../day-11-css-basics/index.html" class="card-link">
+                Open Page &rarr;
+              </a>
+            </article>
+            <article class="project-card">
+              <span class="tag">Python &bull; Day 6</span>
+              <h3>Number Guessing Game</h3>
+              <p>
+                Interactive guessing game using Python's random module,
+                loops, and try/except error handling for bad inputs.
+              </p>
+              <a href="../day-06-python/ex2_guess_game.py" class="card-link">
+                View Script &rarr;
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="site-footer">
+      <div class="container">
+        <p>
+          Day 12 Practice &mdash; Built with CSS Flexbox &amp; Media Queries
+          &bull;
+          <a
+            href="https://github.com/krishgoyal786/python-45-day-journey"
+            target="_blank"
+          >
+            GitHub
+          </a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

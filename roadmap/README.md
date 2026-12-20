@@ -47,7 +47,7 @@
 - [x] **Day 11 — CSS3 Basics (Colors, Fonts, Box Model)** *(Done in `day-11-css-basics`)*
   - Learn: Selectors, colors, margins, borders, padding, linking `style.css` to HTML.
   - Build: Style your profile page cleanly.
-- [ ] **Day 12 — CSS Flexbox & Responsive Design**
+- [x] **Day 12 — CSS Flexbox & Responsive Design** *(Done in `day-12-css-flexbox-responsive`)*
   - Learn: `display: flex`, alignment, cards, navbars, media queries for mobile screens.
   - Build: A responsive **Portfolio Landing Page** (navbar + hero + 3 project cards).
 - [ ] **Day 13 — Bootstrap 5 (Fast, Clean UI for Backend Devs)**
